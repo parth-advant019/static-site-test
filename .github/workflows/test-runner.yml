@@ -1,0 +1,11 @@
+name: test-self-hosted-runner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: self-hosted
+    steps:
+      - name: Hello
+        run: echo "Runner works on Peon"
